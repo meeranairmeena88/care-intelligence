@@ -1,8 +1,8 @@
-# Customer Call Intelligence Assistant
+# Telus Care Intelligence Engine
 
 ## What this project is
 
-The Customer Call Intelligence Assistant is a demonstration tool for customer-care teams.
+Telus Care Intelligence Engine is a demonstration tool for customer-care teams.
 
 Before an agent answers an incoming call, the app brings together the most useful information in one place:
 

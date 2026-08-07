@@ -1,4 +1,4 @@
-﻿"""TELUS Customer Call Intelligence Assistant.
+"""Telus Care Intelligence Engine.
 
 This proof of concept uses only the synthetic CSV bundled with the project.
 The deterministic coach always works; an optional local Ollama model can generate richer, context-aware guidance.
@@ -25,7 +25,7 @@ except ImportError:
     LANGCHAIN_AVAILABLE = False
 
 st.set_page_config(
-    page_title="TELUS Care Intelligence Engine",
+    page_title="Telus Care Intelligence Engine",
     page_icon=":material/phone_in_talk:",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -403,7 +403,7 @@ calls = load_calls()
 st.session_state.setdefault("llm_coaching", {})
 st.session_state.setdefault("selected_customer", calls["customer_id"].iat[0])
 
-st.title("TELUS Care Intelligence Engine")
+st.title("Telus Care Intelligence Engine")
 st.caption("One clear path from priority → customer context → conversation plan.")
 
 with st.sidebar:

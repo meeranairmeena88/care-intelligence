@@ -1,4 +1,4 @@
-# Project: TELUS Customer Call Intelligence Assistant
+# Project: Telus Care Intelligence Engine
 
 ## Goal
 Build a Streamlit proof of concept using synthetic data. The app helps a customer care agent prepare for an incoming call by showing likely reason for call, customer context, risk drivers, conversation strategy, next best action, and suggested opening statement.
