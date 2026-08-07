@@ -1,0 +1,21 @@
+interaction_id,customer_id,interaction_date,business_unit,product,customer_segment,call_driver,contact_channel,previous_contacts_30d,unresolved_previous_contact,service_incident_flag,billing_issue_flag,sentiment_score,risk_score,handle_time_minutes,repeat_contact_within_30d,estimated_cost_per_contact,customer_value_monthly,churn_risk_score
+M001,C001,2026-07-02,Consumer,Fibre Internet,Residential,Internet performance,Phone,2,True,False,False,-0.8,72,18,True,8.5,120,68
+M002,C002,2026-07-03,Consumer,Mobility,Residential,Plan inquiry,Chat,1,False,False,False,0.2,28,9,False,4.2,85,22
+M003,C003,2026-07-04,Business,Business Internet,Small Business,Internet performance,Phone,3,True,True,False,-0.6,81,24,True,10.5,260,74
+M004,C004,2026-07-05,Consumer,Smart Home,Residential,Device setup,Chat,1,True,False,False,-0.4,49,14,True,6.1,95,45
+M005,C005,2026-07-06,Consumer,Fibre Internet,Premium,Service outage,Phone,2,True,True,False,-0.9,88,26,True,11.8,180,82
+M006,C006,2026-07-07,Consumer,Mobility,Residential,Billing dispute,Phone,2,True,False,True,-0.7,76,17,True,8.2,105,71
+M007,C007,2026-07-08,Consumer,Fibre Internet,New Customer,Device setup,Chat,0,False,False,False,0.1,35,12,False,5.4,110,30
+M008,C008,2026-07-09,Business,Business Internet,Small Business,Cancellation request,Phone,3,True,False,True,-0.8,91,21,True,9.9,310,88
+M009,C009,2026-07-10,Consumer,Mobility,Residential,Plan inquiry,Chat,0,False,False,False,0.4,18,8,False,3.8,72,15
+M010,C010,2026-07-11,Consumer,Fibre Internet,Residential,Internet performance,Phone,1,False,True,False,-0.5,63,19,True,8.7,125,57
+M011,C011,2026-07-12,Consumer,Smart Home,Premium,Service outage,Phone,2,True,True,False,-0.6,79,23,True,10.4,165,70
+M012,C012,2026-07-13,Business,Business Internet,Small Business,Billing dispute,Email,1,True,False,True,-0.3,67,16,True,7.6,240,62
+M013,C013,2026-07-14,Consumer,Mobility,Residential,Cancellation request,Phone,2,True,False,False,-0.9,84,20,True,9.1,90,80
+M014,C014,2026-07-15,Consumer,Fibre Internet,New Customer,Device setup,Chat,1,False,False,False,0.0,41,13,False,5.8,115,34
+M015,C015,2026-07-16,Consumer,Fibre Internet,Residential,Internet performance,Phone,3,True,False,False,-0.7,86,22,True,9.7,130,77
+M016,C016,2026-07-17,Business,Business Internet,Small Business,Service outage,Phone,2,True,True,False,-0.5,83,25,True,11.2,275,79
+M017,C017,2026-07-18,Consumer,Mobility,Premium,Billing dispute,Chat,0,False,False,True,-0.2,52,11,False,5.0,150,42
+M018,C018,2026-07-19,Consumer,Smart Home,Residential,Plan inquiry,Chat,1,False,False,False,0.3,31,10,False,4.5,98,26
+M019,C019,2026-07-20,Consumer,Fibre Internet,Residential,Cancellation request,Phone,2,True,False,False,-0.8,78,20,True,9.0,122,73
+M020,C020,2026-07-21,Business,Business Internet,Small Business,Internet performance,Phone,1,True,True,False,-0.4,69,21,True,9.8,255,65

@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+numpy
+langchain-core
+langchain-community
+rank-bm25

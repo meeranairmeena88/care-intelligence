@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,product,days_since_install,app_activated,wifi_quality,recent_outage,open_ticket_count,previous_call_count,last_survey_sentiment,billing_status,plan_type,customer_value,call_reason_text
+C001,Ava Martin,Residential,Fibre Internet,5,No,Poor,No,2,2,Negative,Current,Premium,High,"Internet feels slow and I am frustrated after installation"
+C002,Noah Chen,Residential,Mobility,30,Yes,Good,No,0,1,Positive,Current,Standard,Medium,"Question about roaming charges"
+C003,Emma Roy,Small Business,Business Internet,12,Yes,Average,Yes,1,3,Neutral,Current,Business Pro,High,"Internet was unstable during business hours"
+C004,Liam Patel,Residential,Fibre Internet,3,No,Average,No,1,1,Neutral,Current,Premium,High,"Need help setting up app and WiFi"
+C005,Sophia Wilson,Residential,Home Security,45,Yes,Good,No,0,0,Positive,Current,Standard,Medium,"Question about camera settings"
+C006,Lucas Tremblay,Residential,Fibre Internet,7,No,Poor,Yes,3,4,Negative,Current,Premium,High,"Still having WiFi issues and considering cancelling"
+C007,Olivia Brown,Residential,Mobility,90,Yes,Good,No,1,2,Negative,Past Due,Standard,Medium,"Billing question and unhappy about last support experience"
+C008,Ethan Singh,Small Business,Business Mobility,20,Yes,Average,No,1,1,Neutral,Current,Business,High,"Needs help understanding business plan options"
+C009,Mia Nguyen,Residential,Fibre Internet,2,Yes,Good,No,0,0,Positive,Current,Standard,Low,"General setup confirmation"
+C010,Jackson Lee,Residential,Fibre Internet,6,No,Poor,No,2,3,Negative,Current,Premium,High,"Customer called multiple times after installation"
